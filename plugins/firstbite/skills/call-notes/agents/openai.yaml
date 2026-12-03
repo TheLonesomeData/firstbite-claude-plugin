@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Bite Call Notes"
+  short_description: "File a call onto the right deal, exactly once"
+  default_prompt: "File the notes from this call onto the right First Bite deal."

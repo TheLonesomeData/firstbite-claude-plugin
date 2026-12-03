@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Bite Call Follow-up"
+  short_description: "Create safe CRM updates and a follow-up draft"
+  default_prompt: "Use the call transcript to update First Bite and draft the follow-up."
