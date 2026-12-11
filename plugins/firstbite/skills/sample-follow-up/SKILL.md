@@ -27,7 +27,7 @@ If the user already said when ("samples that landed last week", "use the default
 
 ## 3. Work out each sample's date
 
-- **From delivery:** the delivery date. Not every team uses sample tracking. When a sample has tracking on and has not been delivered yet, it is not due: leave it out. When it has no tracking, use the date it was needed by, then the date it was requested, and say which one you used.
+- **From delivery:** the delivery date. Not every team uses sample tracking. When a sample has tracking on and is not marked delivered yet, it is not due: leave it out. When it has no tracking, or is marked delivered with no delivery date, use the date it was needed by, then the date it was requested, and say which one you used.
 - **From shipping:** the shipped date, with the same fallback.
 - **From the request:** the date it was requested.
 
