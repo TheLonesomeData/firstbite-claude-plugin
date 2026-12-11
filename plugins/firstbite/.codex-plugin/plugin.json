@@ -1,6 +1,6 @@
 {
   "name": "firstbite",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "First Bite, the foodservice go-to-market platform, for a connected First Bite MCP.",
   "author": {
     "name": "First Bite"
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "First Bite",
     "shortDescription": "Foodservice operator data, prospecting and CRM.",
-    "longDescription": "First Bite unifies foodservice operator data, prospecting and CRM. These playbooks teach agents to use a connected First Bite MCP for real work: filing call notes, following up on calls and creating deals.",
+    "longDescription": "First Bite unifies foodservice operator data, prospecting and CRM. These playbooks teach agents to use a connected First Bite MCP for real work: filing call notes and follow-ups, creating deals, following up on samples and reviewing the pipeline.",
     "developerName": "First Bite",
     "category": "Sales",
     "capabilities": [

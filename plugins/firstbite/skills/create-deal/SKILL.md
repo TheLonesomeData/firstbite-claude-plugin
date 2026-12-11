@@ -37,14 +37,14 @@ A deal is an engaged lead for one product. The pipeline is only useful while tha
 
 ## 5. Pair every deal with a reminder
 
-- After creating a deal, offer a follow-up reminder with `manage_crm_records` (record_type `reminder`, action `create`), and create it if the user agrees or already asked. This is the step customers forget most often.
-- After a sample ships, a check-in reminder is the default: ask when, and suggest about a week after the expected delivery if they have no date.
+- After creating a deal, end your reply with one question offering a follow-up reminder, for example "Want a reminder to follow up on Tuesday?". Create it with `manage_crm_records` (record_type `reminder`, action `create`) when the user says yes or already asked for one. This is the step customers forget most often.
+- After a sample goes out, the check-in belongs to the sample-follow-up playbook: say so, and offer to run it once the sample has had time to land. When the user wants a reminder now instead, suggest about a week after the expected delivery.
 
 ## 6. Moving a deal forward
 
 - When the user says a sample went out, move the deal to the workspace's sampling stage. Nearly every workspace has one under its own name ("Sample Sent", "Testing", "Active Engagement", "Sampled"). If exactly one stage clearly means "sample sent", use it and say which; if none or several could, list the real stages and ask.
 - `describe_crm_records` (record_type `deal`) gives each stage's win rate, which says how far along it is (the display order does not). If the user told you which stage to use, move the deal even when that is backwards (a lower win rate), and mention it. If you chose the stage yourself and it is backwards, for example a sampling stage for a deal already in pricing, ask first.
-- Some stages ask for a capture form in the app. If `manage_crm_records` (record_type `deal`, action `update`) refuses a stage for that reason, tell the user to make that move on the deal page.
+- Some stages ask for a capture form. If `manage_crm_records` (record_type `deal`, action `update`) refuses a stage for that reason, read the form with `get_capture_form`, ask the user for its answers, and submit it with `manage_crm_records` (record_type `capture`, action `submit`).
 - When the user reviews many deals at once, suggest the Board view in Deals, where they can drag cards between stages.
 
 ## What this skill cannot do here
