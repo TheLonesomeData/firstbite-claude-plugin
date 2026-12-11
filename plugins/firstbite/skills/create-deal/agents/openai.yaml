@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Bite Create Deal"
+  short_description: "Turn an engaged lead into clean, per-product deals"
+  default_prompt: "Create deals in First Bite for this interested operator."
