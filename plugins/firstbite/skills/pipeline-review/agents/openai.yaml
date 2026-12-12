@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Bite Pipeline Review"
+  short_description: "Total the pipeline and find the deals that went quiet"
+  default_prompt: "Run my weekly pipeline review in First Bite."

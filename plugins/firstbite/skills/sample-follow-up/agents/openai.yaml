@@ -1,0 +1,4 @@
+interface:
+  display_name: "First Bite Sample Follow-up"
+  short_description: "Find samples due a check-in and draft the follow-ups"
+  default_prompt: "Which of my samples need a follow-up? Draft the check-ins."

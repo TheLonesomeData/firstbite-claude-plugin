@@ -9,7 +9,8 @@ Bite account, so Claude works on the same data you see in the app:
 - **CRM:** your accounts, contacts, deals, samples, activities and reminders,
   and reporting on your pipeline.
 - **Playbooks:** step-by-step jobs written by First Bite's customer success
-  team, for filing call notes, following up on a call and creating a deal.
+  team, for filing call notes and drafting the follow-up, creating deals,
+  following up on samples and reviewing your pipeline.
 
 ## Getting started
 

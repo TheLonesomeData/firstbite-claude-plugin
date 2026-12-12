@@ -11,7 +11,7 @@
     {
       "name": "firstbite",
       "source": "./plugins/firstbite",
-      "description": "First Bite's foodservice operator data, prospecting and CRM, with playbooks for call notes, call follow-ups and creating deals.",
+      "description": "First Bite's foodservice operator data, prospecting and CRM, with playbooks for call notes, creating deals, sample follow-ups and pipeline reviews.",
       "category": "sales"
     }
   ]
