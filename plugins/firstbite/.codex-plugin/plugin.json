@@ -17,7 +17,7 @@
     "sales"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.codex-mcp.json",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "First Bite",
     "shortDescription": "Foodservice CRM, operator data",
