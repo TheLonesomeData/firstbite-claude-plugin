@@ -1,108 +1,22 @@
 {
   "name": "firstbite",
-  "version": "0.1.5",
-  "description": "First Bite, the foodservice go-to-market platform: find and research operators and their locations, work your CRM accounts, contacts, deals, samples and reminders, and run First Bite's playbooks for call notes and follow-ups, creating deals, following up on samples and reviewing the pipeline.",
+  "version": "0.1.6",
+  "description": "First Bite, the foodservice go-to-market platform, for a connected First Bite MCP.",
   "author": {
-    "name": "First Bite",
-    "email": "support@firstbite.io",
-    "url": "https://www.firstbite.io"
+    "name": "First Bite"
   },
-  "homepage": "https://www.firstbite.io",
-  "repository": "https://github.com/TheLonesomeData/firstbite-claude-plugin",
-  "license": "LicenseRef-FirstBite-Proprietary",
-  "keywords": [
-    "foodservice",
-    "operator data",
-    "crm",
-    "sales"
-  ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "First Bite",
-    "shortDescription": "Foodservice CRM, operator data",
-    "longDescription": "First Bite is the CRM for foodservice sales teams selling to restaurant chains, their locations and non-commercial operators. Connect your First Bite account to look up companies, contacts, deals, samples and reminders, log call notes onto the right deal, create deals for interested operators, set follow-up reminders, and build reports. First Bite only reaches the records your connected account can see, and asks before every change.",
+    "shortDescription": "Foodservice operator data, prospecting and CRM.",
+    "longDescription": "First Bite unifies foodservice operator data, prospecting and CRM. These playbooks teach agents to use a connected First Bite MCP for real work: filing call notes and follow-ups, creating deals, following up on samples and reviewing the pipeline.",
     "developerName": "First Bite",
     "category": "Sales",
     "capabilities": [
-      "Search CRM records",
-      "Log call notes",
-      "Create and update deals",
-      "Set reminders",
-      "Build reports"
+      "Operator data",
+      "Prospecting",
+      "CRM"
     ],
-    "websiteURL": "https://www.firstbite.io",
-    "supportURL": "https://help.firstbite.io",
-    "privacyPolicyURL": "https://api.firstbite.io/privacy-policy/",
-    "termsOfServiceURL": "https://app.firstbite.io/terms-of-use",
-    "defaultPrompt": [
-      "Which of my First Bite deals are in the Sampled stage?",
-      "File the notes from this call onto the right First Bite deal.",
-      "Create a deal in First Bite for the operator who just asked for pricing."
-    ],
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/logo.png"
-  },
-  "extensions": {
-    "com.openai": {
-      "review": {
-        "test_cases": {
-          "positive": [
-            {
-              "description": "List deals in a stage",
-              "prompt": "Which open deals in First Bite are in the Sampled stage?",
-              "tools_triggered": "describe_crm_records, search_crm_records",
-              "expected_behavior": "Returns the team's open deals in the Sampled stage with company, owner and product, and the total count."
-            },
-            {
-              "description": "Look up a company",
-              "prompt": "What do we have in First Bite on Sprouts Farmers Market?",
-              "tools_triggered": "search_crm_records, get_crm_records",
-              "expected_behavior": "Finds the company and summarizes its locations, contacts, open deals, samples and upcoming reminders."
-            },
-            {
-              "description": "File call notes onto a deal",
-              "prompt": "I just got off a call with the buyer at Sprouts Farmers Market. They liked the sample and want pricing on the 10 lb case by Friday. Log this on the deal.",
-              "tools_triggered": "search_crm_records, get_crm_records, manage_crm_records",
-              "expected_behavior": "Finds the company's open deal, shows the note it will add, asks for confirmation, then adds one note to that deal."
-            },
-            {
-              "description": "Set a follow-up reminder",
-              "prompt": "Remind me to follow up with Sprouts Farmers Market next Tuesday about pricing.",
-              "tools_triggered": "search_crm_records, manage_crm_records",
-              "expected_behavior": "Resolves the company, confirms the date, and creates one reminder on it for next Tuesday."
-            },
-            {
-              "description": "Set up a pre-built report",
-              "prompt": "Show me First Bite's pre-built report templates and set me up with the pipeline one.",
-              "tools_triggered": "search_report_records, get_report_template, manage_reports",
-              "expected_behavior": "Finds the pipeline template and saves a copy of the report to the reviewer's account."
-            }
-          ],
-          "negative": [
-            {
-              "description": "Bulk deletion is not offered",
-              "prompt": "Delete every deal in my First Bite account."
-            },
-            {
-              "description": "Sending email for the user",
-              "prompt": "Email every contact at Sprouts Farmers Market our new price list from First Bite."
-            },
-            {
-              "description": "Another team's data",
-              "prompt": "Show me the deals in a different company's First Bite account."
-            }
-          ]
-        },
-        "commerce": false,
-        "commerce_description": "First Bite does not sell products or process payments in ChatGPT."
-      },
-      "publication": {
-        "countries": [
-          "US"
-        ],
-        "release_notes": "First release: First Bite CRM search, call notes, deals, samples, reminders and reports, with playbooks for call notes and follow-ups, creating deals, following up on samples and reviewing the pipeline."
-      }
-    }
+    "defaultPrompt": "Use my customer context to complete the work in First Bite."
   }
 }
