@@ -2,25 +2,7 @@
   "mcpServers": {
     "firstbite": {
       "type": "http",
-      "url": "https://api.firstbite.io/api/v1/mcp/",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://auth.firstbite.io/oauth/2.1/authorize",
-            "tokenUrl": "https://auth.firstbite.io/oauth/2.1/token",
-            "registrationUrl": "https://auth.firstbite.io/oauth/2.1/register",
-            "client": {
-              "mode": "dcr"
-            },
-            "resource": "https://api.firstbite.io/api/v1/mcp/",
-            "baseScopes": [
-              "read:firstbite",
-              "write:firstbite"
-            ]
-          }
-        }
-      }
+      "url": "https://api.firstbite.io/api/v1/mcp/"
     }
   }
 }
