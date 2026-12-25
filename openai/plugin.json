@@ -1,6 +1,6 @@
 {
   "name": "firstbite",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "First Bite, the foodservice go-to-market platform: find and research operators and their locations, work your CRM accounts, contacts, deals, samples and reminders, and run First Bite's playbooks for call notes and follow-ups, creating deals, following up on samples and reviewing the pipeline.",
   "author": {
     "name": "First Bite",
@@ -34,7 +34,7 @@
     "websiteURL": "https://www.firstbite.io",
     "supportURL": "https://help.firstbite.io",
     "privacyPolicyURL": "https://api.firstbite.io/privacy-policy/",
-    "termsOfServiceURL": "https://app.firstbite.io/terms-of-use",
+    "termsOfServiceURL": "https://api.firstbite.io/terms-of-use/",
     "defaultPrompt": [
       "Which of my First Bite deals are in the Sampled stage?",
       "File the notes from this call onto the right First Bite deal.",
